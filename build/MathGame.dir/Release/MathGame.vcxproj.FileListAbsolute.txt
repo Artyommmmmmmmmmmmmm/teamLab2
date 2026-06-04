@@ -1,0 +1,2 @@
+C:\Users\User\Desktop\group2\build\Release\glew32.dll
+C:\Users\User\Desktop\group2\build\MathGame.dir\Release\MathGame.vcxproj.Up2Date

@@ -1,0 +1,2 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets(2203,5): warning MSB9008: указанный проект C:\Users\User\Desktop\group2\build\ZERO_CHECK.vcxproj не существует.
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(564,5): error MSB3191: Не удается создать каталог "C:\Users\User\Desktop\group2\build\Debug\". Отказано в доступе по пути "C:\Users\User\Desktop\group2\build\Debug\".
